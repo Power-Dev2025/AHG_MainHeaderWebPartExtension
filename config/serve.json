@@ -1,0 +1,29 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/spfx-serve.schema.json",
+  "port": 4321,
+  "https": true,
+  "serveConfigurations": {
+    "default": {
+      "pageUrl": "https://developsg.sharepoint.com/sites/AHL_Intranet",
+      "customActions": {
+        "2d9dae1e-6780-4b54-8e3e-fac5c1ceeadf": {
+          "location": "ClientSideExtension.ApplicationCustomizer",
+          "properties": {
+            "testMessage": "Test message"
+          }
+        }
+      }
+    },
+    "headerExtension": {
+      "pageUrl": "https://developsg.sharepoint.com/sites/AHL_Intranet",
+      "customActions": {
+        "2d9dae1e-6780-4b54-8e3e-fac5c1ceeadf": {
+          "location": "ClientSideExtension.ApplicationCustomizer",
+          "properties": {
+            "testMessage": "Test message"
+          }
+        }
+      }
+    }
+  }
+}

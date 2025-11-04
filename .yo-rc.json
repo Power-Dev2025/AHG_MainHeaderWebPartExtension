@@ -1,0 +1,22 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "18.20.4",
+    "sdksVersions": {
+      "@microsoft/microsoft-graph-client": "3.0.2",
+      "@microsoft/teams-js": "2.24.0"
+    },
+    "version": "1.20.0",
+    "libraryName": "main-web-part-extension",
+    "libraryId": "a4b1e2d4-a2b6-43e3-95dd-55fa90b8f8de",
+    "environment": "spo",
+    "packageManager": "npm",
+    "solutionName": "MainWebPartExtension",
+    "solutionShortDescription": "MainWebPartExtension description",
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "componentType": "extension",
+    "extensionType": "ApplicationCustomizer"
+  }
+}

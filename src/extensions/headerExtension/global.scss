@@ -1,0 +1,223 @@
+
+$body-bgcol: #F5F5F5;
+$gradient-bgcol: #660000;
+$gradient-col: linear-gradient(145deg,rgba(102, 0, 0, 1) 0%, rgba(70, 0, 0, 1) 100%);
+$breakpoint-tablet: 768px;
+$primary-font: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+$primary-col: #790000;
+$secondary-col: #1B294B;
+$text-color-dark:#000;
+$text-color-grey:#333;
+$text-color-light: #FFF;
+$dropmenu-col: #660000;
+$dropMenu-hovercol: #2D0000;
+
+$dropbox-shadow:rgba(0, 0, 0, 0.24) 0px 3px 8px;
+$border-radius: 10px;
+
+body{
+    background-color: $body-bgcol;
+}
+*{
+    list-style: none;
+    text-decoration: none;
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: $primary-font;
+}
+@mixin ds-flex{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+//
+//@import '_global';
+
+header.header{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: flex-start;
+    width: 100%;
+    height: auto;
+    gap: 40px;
+    background-color: $primary-col;
+    padding: 10px;
+    margin-bottom: 0;
+    z-index: 999;
+
+    .logo{
+        width: auto;
+        //height: 50px;
+        height: 75px;
+        img{
+            height: 100%;
+        }
+    }
+    
+    nav{
+        width: auto;
+        ul{
+            li{
+                display: inline;
+                position: relative;
+                a{
+                    color: $text-color-light;
+                    font-size: 20px;
+                    font-weight: 600;
+                    padding: 8px 15px;
+                    
+                    &:hover{
+                        color: $text-color-light;
+                        background-image: linear-gradient(currentColor, currentColor);
+                        background-repeat: no-repeat;
+                        background-position: center bottom;
+                        background-size: calc(5ch) 2px;   /* 5 characters wide, 2px thick line */
+                        padding-bottom: 10px; 
+                    }
+                }
+                .active{
+                        background-image: linear-gradient(currentColor, currentColor);
+                        background-repeat: no-repeat;
+                        background-position: center bottom;
+                        background-size: calc(5ch) 2px;   /* 5 characters wide, 2px thick line */
+                        padding-bottom: 10px; 
+                    }
+                .dropMenu{
+                    position: absolute;
+                    top: 32px;
+                    left: 18px;
+                    display: grid;
+                    gap: 1px;
+                    width: 150px;
+                    display: none;
+                    z-index: 9999;
+                    a{
+                        background-color: $dropmenu-col;
+                        padding: 6px 10px;
+                        &:hover{
+                            background-color: $dropMenu-hovercol;
+                            background-image: none;
+                        }
+                    }
+                }
+                &:hover .dropMenu{
+                    display: grid;
+                }
+            }
+        }
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+//Old code Commented Below
+// comment code
+// $body-bgcol: #F5F5F5;
+// $primary-col: #790000;
+// $text-color-light: #FFF;
+// $dropmenu-col: #660000;
+// $dropMenu-hovercol: #2D0000;
+// $primary-font: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+// body {
+//   background-color: $body-bgcol;
+// }
+
+// * {
+//   list-style: none;
+//   text-decoration: none;
+//   box-sizing: border-box;
+//   margin: 0;
+//   padding: 0;
+//   font-family: $primary-font;
+// }
+
+// header.header {
+//   display: flex;
+//   align-items: center;
+//   width: 100%;
+//   background-color: $primary-col;
+//   padding: 10px 40px;
+//   gap: 40px;
+//   z-index: 999;
+
+//   .logo {
+//     width: auto;
+//   }
+
+//   nav {
+//     ul {
+//       li {
+//         display: inline-block;
+//         position: relative;
+
+//         a {
+//           color: $text-color-light;
+//           font-size: 18px;
+//           font-weight: 600;
+//           padding: 8px 15px;
+//           position: relative;
+//           transition: all 0.3s ease;
+
+//           // Hover: half-width underline
+//           &:hover::after {
+//             content: "";
+//             position: absolute;
+//             left: 25%;
+//             bottom: 0;
+//             width: 50%;
+//             height: 2px;
+//             background-color: currentColor;
+//           }
+//         }
+
+//         // Active link: half-width underline
+//         a.active::after {
+//           content: "";
+//           position: absolute;
+//           left: 25%;
+//           bottom: 0;
+//           width: 50%;
+//           height: 2px;
+//           background-color: currentColor;
+//         }
+
+//         .dropMenu {
+//           position: absolute;
+//           top: 32px;
+//           left: 18px;
+//           display: none;
+//           width: 150px;
+//           z-index: 9999;
+
+//           a {
+//             background-color: $dropmenu-col;
+//             padding: 6px 10px;
+//             display: block;
+
+//             &:hover {
+//               background-color: $dropMenu-hovercol;
+//               background-image: none;
+//             }
+//           }
+//         }
+
+//         &:hover .dropMenu {
+//           display: block;
+//         }
+//       }
+//     }
+//   }
+// }
